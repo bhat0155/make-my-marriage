@@ -5,8 +5,8 @@ wedding, invite family members to help manage it, and handle events, tasks, gues
 invitations and RSVPs, expenses, vendors, a public wedding website, and private photo
 galleries. Guests never need an account — they use secure links.
 
-> **Status: project foundation only.** The app currently shows a setup-verification page
-> and a health endpoint. No product features are built yet. See [Project status](#project-status).
+> **Status:** scaffold and marketing homepage are built; product features are not. See
+> [`progress.md`](progress.md) for the detailed, always-current status.
 
 ## Documentation
 
@@ -46,7 +46,7 @@ cp .env.example .env.local   # optional — nothing is required to start
 npm run dev
 ```
 
-Open <http://localhost:3000> for the setup page and <http://localhost:3000/api/health>
+Open <http://localhost:3000> for the homepage and <http://localhost:3000/api/health>
 for the health check.
 
 ## Environment variables
@@ -92,7 +92,5 @@ an envelope — business rules live in services, and every private query include
 
 ## Project status
 
-Done: tooling, design tokens, setup page, `/api/health`, error/response/logging foundations,
-DB connection utility, test setup.
-Not started: authentication, weddings, members, events, tasks, guests, invitations/RSVP,
-expenses, vendors, wedding website, gallery/QR, livestream, email and background jobs.
+See [`progress.md`](progress.md) — it tracks what is built, what is not, known issues and next
+steps, and is updated with every feature change.
