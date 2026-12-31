@@ -1,0 +1,189 @@
+@import "tailwindcss";
+
+/* Make My Marriage design tokens (from the Stitch designs). */
+:root {
+  --mmm-burgundy-deep: #641e35;
+  --mmm-wine: #7b3049;
+  --mmm-burgundy-muted: #9a596d;
+  --mmm-blush: #f3e8eb;
+  --mmm-ivory: #faf9f7;
+  --mmm-white: #ffffff;
+  --mmm-charcoal: #292629;
+  --mmm-grey: #777174;
+  --mmm-border: #eae5e6;
+
+  /* Semantic aliases used by components (shadcn-style). */
+  --background: var(--mmm-ivory);
+  --foreground: var(--mmm-charcoal);
+  --card: var(--mmm-white);
+  --primary: var(--mmm-burgundy-deep);
+  --primary-hover: var(--mmm-wine);
+  --primary-foreground: var(--mmm-white);
+  --secondary: var(--mmm-wine);
+  --secondary-foreground: var(--mmm-white);
+  --muted-foreground: var(--mmm-grey);
+  --accent: var(--mmm-burgundy-muted);
+  --border: var(--mmm-border);
+  --ring: var(--mmm-wine);
+}
+
+@theme inline {
+  --color-burgundy-deep: var(--mmm-burgundy-deep);
+  --color-wine: var(--mmm-wine);
+  --color-burgundy-muted: var(--mmm-burgundy-muted);
+  --color-blush: var(--mmm-blush);
+  --color-ivory: var(--mmm-ivory);
+  --color-charcoal: var(--mmm-charcoal);
+  --color-warm-grey: var(--mmm-grey);
+  --color-line: var(--mmm-border);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+
+  /* Stitch semantic colors. */
+  --color-deep-burgundy: var(--mmm-burgundy-deep);
+  --color-muted-burgundy: var(--mmm-burgundy-muted);
+  --color-soft-blush: var(--mmm-blush);
+  --color-warm-ivory: var(--mmm-ivory);
+  --color-light-border: var(--mmm-border);
+  --color-on-primary: #ffffff;
+  --color-primary-container: #f3e8eb;
+  --color-on-primary-container: #3f0119;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #ffecef;
+  --color-on-secondary-container: #5b1630;
+  --color-tertiary: #9a596d;
+  --color-on-tertiary: #ffffff;
+  --color-surface: #faf9f7;
+  --color-on-surface: #292629;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #ffffff;
+  --color-surface-container: #f3e8eb;
+  --color-surface-container-high: #eae5e6;
+  --color-on-surface-variant: #5e5e5d;
+  --color-outline: #777174;
+  --color-outline-variant: #eae5e6;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-success: #2e6b4e;
+  --color-on-success: #ffffff;
+
+  /* Stitch radii: sm 6, base 8 (Stitch DEFAULT), md 12, lg 16, xl 20. */
+  --radius-sm: 6px;
+  --radius-base: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  /* Stitch spacing scale. */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-sm: 48px;
+  --spacing-section-lg: 80px;
+  --spacing-page-margin: 24px;
+
+  /* Fonts are injected by next/font in layout.tsx. */
+  --font-display: var(--font-gelasio), Georgia, serif;
+  --font-headline: var(--font-gelasio), Georgia, serif;
+  --font-title: var(--font-lato), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-lato), ui-sans-serif, system-ui, sans-serif;
+  --font-label: var(--font-lato), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-lato), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-source-code-pro), ui-monospace, monospace;
+
+  /* Stitch type scale: size / line-height / letter-spacing / weight. */
+  --text-display-lg: 52px;
+  --text-display-lg--line-height: 60px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 600;
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 600;
+  --text-headline-lg: 38px;
+  --text-headline-lg--line-height: 46px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 600;
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 34px;
+  --text-headline-lg-mobile--letter-spacing: -0.15px;
+  --text-headline-lg-mobile--font-weight: 600;
+  --text-headline-md: 28px;
+  --text-headline-md--line-height: 36px;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 600;
+  --text-headline-sm: 20px;
+  --text-headline-sm--line-height: 28px;
+  --text-headline-sm--letter-spacing: 0px;
+  --text-headline-sm--font-weight: 700;
+  --text-title-lg: 18px;
+  --text-title-lg--line-height: 26px;
+  --text-title-lg--letter-spacing: 0px;
+  --text-title-lg--font-weight: 700;
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 700;
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 28px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+  --text-body-md: 16px;
+  --text-body-md--line-height: 24px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+  --text-body-sm: 14px;
+  --text-body-sm--line-height: 20px;
+  --text-body-sm--letter-spacing: 0px;
+  --text-body-sm--font-weight: 400;
+  --text-label-lg: 15px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 700;
+  --text-label-md: 13px;
+  --text-label-md--line-height: 18px;
+  --text-label-md--letter-spacing: 0.2px;
+  --text-label-md--font-weight: 700;
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.2px;
+  --text-label-sm--font-weight: 600;
+  --text-mono-sm: 13px;
+  --text-mono-sm--line-height: 18px;
+  --text-mono-sm--letter-spacing: 0px;
+  --text-mono-sm--font-weight: 500;
+
+  /* Stitch motion. */
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --default-transition-duration: 150ms;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
